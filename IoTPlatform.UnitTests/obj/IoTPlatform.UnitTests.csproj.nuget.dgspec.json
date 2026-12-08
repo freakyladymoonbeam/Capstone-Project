@@ -1133,6 +1133,10 @@
             "MSTest": {
               "target": "Package",
               "version": "[4.0.2, )"
+            },
+            "System.Security.Cryptography.Pkcs": {
+              "target": "Package",
+              "version": "[11.0.0-rc.3.26522.148, )"
             }
           },
           "imports": [
