@@ -1682,7 +1682,8 @@
           "IoTPlatform.Application": "1.0.0",
           "IoTPlatform.Domain": "1.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.14",
-          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.14"
+          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.14",
+          "System.Security.Cryptography.Pkcs": "11.0.0-rc.3.26522.148"
         },
         "compile": {
           "bin/placeholder/IoTPlatform.Infrastructure.dll": {}

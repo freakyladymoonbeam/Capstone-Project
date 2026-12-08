@@ -10,3 +10,16 @@
 /workspaces/Capstone-Project/IoTPlatform.Domain/obj/Debug/net10.0/refint/IoTPlatform.Domain.dll
 /workspaces/Capstone-Project/IoTPlatform.Domain/obj/Debug/net10.0/IoTPlatform.Domain.pdb
 /workspaces/Capstone-Project/IoTPlatform.Domain/obj/Debug/net10.0/ref/IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\bin\Debug\net10.0\IoTPlatform.Domain.deps.json
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\bin\Debug\net10.0\IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\bin\Debug\net10.0\IoTPlatform.Domain.pdb
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.AssemblyInfoInputs.cache
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.AssemblyInfo.cs
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.sourcelink.json
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\refint\IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatform.Domain.pdb
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\ref\IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Domain\obj\Debug\net10.0\IoTPlatf.8D2B5983.Up2Date

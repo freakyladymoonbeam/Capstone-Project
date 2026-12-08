@@ -14,3 +14,19 @@
 /workspaces/Capstone-Project/IoTPlatform.Application/obj/Debug/net10.0/refint/IoTPlatform.Application.dll
 /workspaces/Capstone-Project/IoTPlatform.Application/obj/Debug/net10.0/IoTPlatform.Application.pdb
 /workspaces/Capstone-Project/IoTPlatform.Application/obj/Debug/net10.0/ref/IoTPlatform.Application.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\bin\Debug\net10.0\IoTPlatform.Application.deps.json
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\bin\Debug\net10.0\IoTPlatform.Application.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\bin\Debug\net10.0\IoTPlatform.Application.pdb
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\bin\Debug\net10.0\IoTPlatform.Domain.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\bin\Debug\net10.0\IoTPlatform.Domain.pdb
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.csproj.AssemblyReference.cache
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.AssemblyInfoInputs.cache
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.AssemblyInfo.cs
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.csproj.CoreCompileInputs.cache
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.sourcelink.json
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatf.F6DA09C2.Up2Date
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\refint\IoTPlatform.Application.dll
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\IoTPlatform.Application.pdb
+C:\Users\Jacqueline\Documents\Cambrian College\STY-1004 - Software Development\Capstone-Project\IoTPlatform.Application\obj\Debug\net10.0\ref\IoTPlatform.Application.dll

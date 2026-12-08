@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "odolPbIPn4k=",
+  "dgSpecHash": "3WGw1/SVtLA=",
   "success": true,
   "projectFilePath": "C:\\Users\\Jacqueline\\Documents\\Cambrian College\\STY-1004 - Software Development\\Capstone-Project\\IoTPlatform.UnitTests\\IoTPlatform.UnitTests.csproj",
   "expectedPackageFiles": [
@@ -62,9 +62,9 @@
     "C:\\Users\\Jacqueline\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512",
     "C:\\Users\\Jacqueline\\.nuget\\packages\\system.security.cryptography.pkcs\\11.0.0-rc.3.26522.148\\system.security.cryptography.pkcs.11.0.0-rc.3.26522.148.nupkg.sha512",
     "C:\\Users\\Jacqueline\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.11\\system.security.cryptography.protecteddata.9.0.11.nupkg.sha512",
-    "C:\\Users\\Jacqueline\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
     "C:\\Users\\Jacqueline\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
-    "C:\\Users\\Jacqueline\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512"
+    "C:\\Users\\Jacqueline\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Jacqueline\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512"
   ],
   "logs": []
 }
